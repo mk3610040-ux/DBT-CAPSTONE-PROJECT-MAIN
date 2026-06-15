@@ -314,6 +314,12 @@ Implement the following:
 ## Project workflow and progress
 This repository is being developed in small, meaningful steps so that progress can be tracked clearly over time.
 
+### Feature branch workflow demo
+This branch is used to demonstrate a standard development workflow:
+1. Create a feature branch for isolated changes.
+2. Validate the changes locally.
+3. Merge the branch into main only after checks pass.
+
 Typical milestones include:
 1. Initial project and environment setup
 2. dbt source and staging model creation
