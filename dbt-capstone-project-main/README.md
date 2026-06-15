@@ -310,3 +310,17 @@ Implement the following:
 * Add descriptions to the silver tables and their columns
 * Use a '{{ doc("...") }}'-based documentation at least once
 * Create an overview.md where you discuss in a few sentences how the silver tables interconnect
+
+## Project workflow and progress
+This repository is being developed in small, meaningful steps so that progress can be tracked clearly over time.
+
+Typical milestones include:
+1. Initial project and environment setup
+2. dbt source and staging model creation
+3. Data quality checks and documentation
+4. CI automation and local verification helpers
+
+For a quick local verification run, use:
+```powershell
+./scripts/verify_dbt.ps1
+```
